@@ -4,5 +4,5 @@
 - Juan Camilo Bages
 # Apps escogidas
 - [Habatica (web)](https://github.com/HabitRPG/habitica)
-- [Habatica (móvil)](https://github.com/HabitRPG/habitica-android)
+- [Kouchat (móvil)](https://github.com/blurpy/kouchat-android)
 - [MyExpenses (móvil)](https://github.com/mtotschnig/MyExpenses)
