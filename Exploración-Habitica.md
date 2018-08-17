@@ -21,6 +21,20 @@ Queremos poder realizar pruebas en un entorno local. Gracias a que Habitica es u
 *Después de registrarme en local. Habitica utiliza MongoDB*
 # Funcionalidades
 
+Aunque parece un concepto sencillo, cuenta con una multitud de opciones y funcionalidades para brindarle la mejor experiencia a sus usuarios. Las que pudimos identificar son:
+* Registrar un usuario
+* Personalizar un avatar
+* Personalizar los objetivos
+* Crear hábitos, dailies y TO-DO's, y registrar el progreso en ellos
+* Comprar recompensas
+* Crear un grupo
+* Invitar usuarios al grupo
+* Chatear en la taberna
+* Crear desafíos
+* Buscar desafíos
+* Buscar y unirse a hermandades
+* Completar misiones
+
 # Errores/Bugs/Comentarios
 
 Después de haber creado mi personaje y haber empezado a realizar mis logros ganando experiencia no he encontrado errores que hayan dañado o hecho inconsistente la información de la aplicación. Lo que sí encontré fueron dos casos curiosos, uno relacionado al lenguaje y otro a la visibilidad del texto. A continuación se ven imágenes de estos casos.
