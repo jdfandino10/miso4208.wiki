@@ -6,15 +6,17 @@
 
 Queremos poder realizar pruebas en un entorno local. Gracias a que Habitica es un proyecto open source, cuenta con una [guía de instalación](http://habitica.wikia.com/wiki/Setting_up_Habitica_Locally_on_Linux) muy completa. Siguiendo los pasos al pie de la letra casi todo funcionó a la perfección. Solo hubo un inconveniente, en la sección "Review the Server Output" dice que hay que correr el servidor con el comando `npm start`, pero en mi máquina no funcionó ese comando. La alternativa que encontré fue utilizar `node ./website/server/index.js`.
 
-<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/instalacion.jpg?raw=true" alt="Screenshot instalacion" width="550">
+<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/instalacion.png?raw=true" alt="Screenshot instalacion" width="550">
 
 *Lo más demorado fue descargar el repositorio con sus dependencias.*
 
-<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/local_habitica.jpg?raw=true" alt="Screenshot local" width="550">
+
+<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/local_habitica.png?raw=true" alt="Screenshot local" width="550">
 
 *¡Habitica corriendo en localhost!*
 
-<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/personaje_local.jpg?raw=true" alt="Screenshot local personaje" width="550">
+
+<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/personaje_local.png?raw=true" alt="Screenshot local personaje" width="550">
 
 *Después de registrarme en local. Habitica utiliza MongoDB*
 # Funcionalidades
@@ -27,12 +29,14 @@ Después de haber creado mi personaje y haber empezado a realizar mis logros gan
 
 *Un pedazo de texto está en inglés, siendo que todo lo demás está en español.*
 
+
 <img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/Inkedtexto_sobre_texto_LI.jpg?raw=true" alt="Screenshot error visibilidad del texto" width="550">
 
 *El texto de abajo se sobre lapa haciendo que no se pueda leer.*
 
 También corrimos pruebas con Lighthouse, y éstos son los resultados:
+
 <img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/prueba_lighthouse.png?raw=true" alt="Resultados lighthouse" width="550">
 
-*Se observa que la app tiene buen puntaje en accesibilidad, SEO y buenas prácticas, pero no tanto en desempeño ni progressive app.*
+*Se observa que la app tiene buen puntaje en accesibilidad, buenas prácticas y SEO, pero no tanto en desempeño ni progressive web app.*
 
