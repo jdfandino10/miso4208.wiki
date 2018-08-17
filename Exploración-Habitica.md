@@ -8,3 +8,12 @@ Queremos poder realizar pruebas en un entorno local. Gracias a que Habitica es u
 -- TODO: add image
 
 # Funcionalidades
+
+# Errores/Bugs/Comentarios
+
+Después de haber creado mi personaje y haber empezado a realizar mis logros ganando experiencia no he encontrado errores que hayan dañado o hecho inconsistente la información de la aplicación. Lo que sí encontré fueron dos casos curiosos, uno relacionado al lenguaje y otro a la visibilidad del texto. A continuación se ven imágenes de estos casos.
+
+<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/error_1.jpg?raw=true" alt="error_1.jpg" width="400">
+
+*Un pedazo de texto está en inglés, siendo que todo lo demás está en español.*
+
