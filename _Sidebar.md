@@ -7,9 +7,9 @@
 * [Estrategia de pruebas Kouchat](https://github.com/jdfandino10/miso4208/wiki/Estrategia-de-pruebas-Kouchat)
 * [Estrategia de pruebas MyExpenses](https://github.com/jdfandino10/miso4208/wiki/Estrategia-de-pruebas-MyExpenses)
 ## Arquitectura de la solución
-* [Arquitectura de solución Habitica](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-solución-Habitica)
-* [Arquitectura de solución Kouchat](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-solución-Kouchat)
-* [Arquitectura de solución MyExpenses](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-solución-MyExpenses)
+* [Arquitectura de proyecto Habitica](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-proyecto-Habitica)
+* [Arquitectura de proyecto Kouchat](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-proyecto-Kouchat)
+* [Arquitectura de proyecto MyExpenses](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-proyecto-MyExpenses)
 ## Exploración
 * [Exploración Habitica](https://github.com/jdfandino10/miso4208/wiki/Exploraci%C3%B3n-Habitica)
 * [Exploración Kouchat](https://github.com/jdfandino10/miso4208/wiki/Exploraci%C3%B3n-Kouchat)
