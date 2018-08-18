@@ -1,6 +1,6 @@
 # Introducción
-[Integrantes y apps](https://github.com/jdfandino10/miso4208/wiki/Pruebas-Autom%C3%A1ticas-2018-20)
-[Bitácora](https://github.com/jdfandino10/miso4208/wiki/Bitácora)
+* [Integrantes y apps](https://github.com/jdfandino10/miso4208/wiki/Pruebas-Autom%C3%A1ticas-2018-20)
+* [Bitácora](https://github.com/jdfandino10/miso4208/wiki/Bitácora)
 # Sprint 1
 ## Estrategia de pruebas
 * [Estrategia de pruebas Habitica](https://github.com/jdfandino10/miso4208/wiki/Estrategia-de-pruebas-Habitica)
