@@ -1,1 +1,1 @@
-Para realizar las pruebas end 2 end se utilizará el software Cypress. La aplicación se correrá en local en una máquina virtual linux con 2 gigas de RAM. La base de datos se correrá en local. Se tendrá un usuario de pruebas en dicha base de datos. 
+Para realizar las pruebas end 2 end se utilizará el software Cypress. Cypress se correrá en local en una máquina virtual linux con 2 gigas de RAM. Las pruebas se harán sobre la aplicación en producción. Se creará un usuario para dicho propósito.
