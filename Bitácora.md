@@ -5,3 +5,8 @@
 * **[General, 18/08/18]** Nuestra entrega del MS1 estuvo incompleta. Creímos que la entrega era solamente el link al repo y lo demás era para ir adelantando (porque creíamos que algunas de las cosas que se pedían iban a ser explicadas más a fondo en los siguientes capítulos del libro/talleres, pues la descripción del Sprint 1 dice que tiene los primeros 3 capítulos y talleres como pre-requisitos). También se nos olvidó que además de foros hay Slack, por lo cual nos perdimos de información valiosa para dicha entrega.
 * **[Habitica, 18/08/18]** Descripción de app y su arquitectura. Se explicó de qué trata la app y qué tecnologías utiliza.
 * **[Habitica, 18/08/18]** Agregar objetivos de pruebas. Se describió que lo que buscamos es: 1. conocer mejor la app, 2. mejorar la experiencia de usuario, 3. agregar nuevas funcionalidades sin romper lo anterior.
+## Micro Sprint 2
+* **[Habitica, 23/08/18]** Decidimos que contamos con 10 horas persona y máquina para la implementación de las pruebas e2e.
+* **[Habitica, 23/08/18]** Definimos las funcionalidades que vamos a probar. Al rededor de 11.
+* **[Habitica, 23/08/18]** Concluimos que las pruebas iban a ser a nivel de integración y de tipo bottom up.
+* **[Habitica, 23/08/18]** Describimos que realizaríamos las pruebas e2e con Cypress, corriendo en local en una máquina virtual.
