@@ -15,7 +15,6 @@ Nuestro objetivo con estas pruebas es verificar la corrección de alguna funcion
 * Login:
   * Usuario inexistente
   * Usuario existente
-  * Crear usuario
 * Tareas/habitos:
   * Añadir tarea diaria
   * Añadir tarea pendiente
