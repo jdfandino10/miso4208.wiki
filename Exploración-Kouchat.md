@@ -13,10 +13,3 @@ Desconexión temporal del chat.
 Cambio de nombre de usuario.
 Cambio de nombre de chat global.
 Entre otras.
-
-# Aplicación bajo prueba (AUT)
-Como se menciona en el repositorio del [código fuente del proyecto kouchat-android](https://github.com/blurpy/kouchat-android), la aplicación kouchat está desarrollada sobre Java, por lo cual debemos buscar herramientas que nos permitan realizar pruebas sobre aplicaciones Java en dispositivos Android.
-
-# Estrategia de pruebas
-Como estrategia de pruebas, de acuerdo a lo fijado por el curso, se realizarán pruebas E2E Testing y Headless Testing, inicialmente E2E Testing. Se considera Robotium y Appium como herramientas viables para la automatización de pruebas.
-
