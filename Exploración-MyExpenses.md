@@ -19,25 +19,10 @@ Como ya se mencionó antes y como se menciona a continuación, estas son algunas
 * Visualizar una distribución de las finanzas personales del usuario
 * Agrupar las finanzas personales del usuario según un criterio
 * Ordenar las finanzas personales del usuario según un criterio
+* Filtrar las finanzas personales del usuario según un criterio
 * Exportar las finanzas personales del usuario
 * Imprimir las finanzas personales del usuario
 
 # Errores/Bugs/Comentarios
 
-Después de haber creado mi personaje y haber empezado a realizar mis logros ganando experiencia no he encontrado errores que hayan dañado o hecho inconsistente la información de la aplicación. Lo que sí encontré fueron dos casos curiosos, uno relacionado al lenguaje y otro a la visibilidad del texto. A continuación se ven imágenes de estos casos.
-
-<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/error_1.jpg?raw=true" alt="Screenshot error lenguaje" width="550">
-
-*Un pedazo de texto está en inglés, siendo que todo lo demás está en español.*
-
-
-<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/Inkedtexto_sobre_texto_LI.jpg?raw=true" alt="Screenshot error visibilidad del texto" width="550">
-
-*El texto de abajo se sobre lapa haciendo que no se pueda leer.*
-
-También corrimos pruebas con Lighthouse, y éstos son los resultados:
-
-<img src="/jdfandino10/miso4208/blob/master/images/wiki/habitica/prueba_lighthouse.png?raw=true" alt="Resultados lighthouse" width="550">
-
-*Se observa que la app tiene buen puntaje en accesibilidad, buenas prácticas y SEO, pero no tanto en desempeño ni progressive web app.*
-
+En la exploración básica de la aplicación y sus funcionalidades no se encontró ningún error.
