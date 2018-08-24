@@ -5,7 +5,7 @@ Esta aplicación sigue la arquitectura de cliente-servidor, donde el servidor ut
 
 # Contexto de ejecución del proceso de pruebas
 
-Para este proyecto estimamos que contamos con alrededor de 10 horas persona y 10 horas máquina, en donde las horas persona y máquina serán utilizadas en la implementación de las pruebas y la verificación de que corran correctamente. Planeamos correr la aplicación de manera local y hacer pruebas en dicho entorno (Máquina virtual linux, 2 gigas de RAM). No planeamos pagar recursos de pruebas en esta iteración.
+Para este proyecto estimamos que contamos con alrededor de 10 horas persona y 10 horas máquina, en donde las horas persona y máquina serán utilizadas en la implementación de las pruebas y la verificación de que corran correctamente. Planeamos correr las pruebas en la maquina virtual (linux, 2 gigas de RAM) utilizando la página que está en producción de habitica. No planeamos pagar recursos de pruebas en esta iteración.
 
 # Objetivos del proceso de pruebas
 
