@@ -9,4 +9,4 @@
 * **[Habitica, 23/08/18]** Decidimos que contamos con 10 horas persona y máquina para la implementación de las pruebas e2e.
 * **[Habitica, 23/08/18]** Definimos las funcionalidades que vamos a probar. Al rededor de 10.
 * **[Habitica, 23/08/18]** Concluimos que las pruebas iban a ser a nivel de integración y de tipo bottom up.
-* **[Habitica, 23/08/18]** Describimos que realizaríamos las pruebas e2e con Cypress, corriendo en local en una máquina virtual.
+* **[Habitica, 23/08/18]** Describimos que realizaríamos las pruebas e2e con Cypress, corriendo en local Cypress para hacer pruebas sobre la página en producción de habitica.
