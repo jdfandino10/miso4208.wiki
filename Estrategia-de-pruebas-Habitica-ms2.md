@@ -13,19 +13,19 @@ Nuestro objetivo con estas pruebas es verificar la corrección de alguna funcion
 
 # Funcionalidades a probar
 * Login:
-- Usuario inexistente
-- Usuario existente
-- Crear usuario
+  * Usuario inexistente
+  * Usuario existente
+  * Crear usuario
 * Tareas/habitos:
-- Añadir tarea diaria
-- Añadir tarea pendiente
-- Añadir hábito
-- Cumplir tarea diaria
-- Cumplir tarea pendiente
-- Cumplir habito
-- Buscar tareas/habitos
+  * Añadir tarea diaria
+  * Añadir tarea pendiente
+  * Añadir hábito
+  * Cumplir tarea diaria
+  * Cumplir tarea pendiente
+  * Cumplir habito
+  * Buscar tareas/habitos
 * Tienda:
-- Comprar recompensa
+  * Comprar recompensa
 
 # Tipos y niveles de pruebas a realizar
 
