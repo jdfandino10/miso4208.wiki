@@ -6,6 +6,18 @@
 
 La instalación de esta aplicación es sencilla pues esta se encuentra disponible para descargar directamente en la tienda Google Play de Android.
 
+<img src="/jdfandino10/miso4208/blob/master/images/wiki/myexpenses/googleplay.jpg?raw=true" alt="MyExpenses en Google Play Store" width="550">
+
+*MyExpenses desde la tienda Google Play de Android.*
+
+<img src="/jdfandino10/miso4208/blob/master/images/wiki/myexpenses/installed.jpg?raw=true" alt="MyExpenses instalada en Android" width="550">
+
+*MyExpenses instalada en un teléfono Android.*
+
+<img src="/jdfandino10/miso4208/blob/master/images/wiki/myexpenses/firstopen.png?raw=true" alt="Primera vez abriendo la aplicación MyExpenses" width="550">
+
+*MyExpenses abierta por primera vez en un teléfono Android.*
+
 # Funcionalidades
 
 Como ya se mencionó antes y como se menciona a continuación, estas son algunas de las funcionalidades identificadas en la aplicación [MyExpenses](https://myexpenses.mobi):
