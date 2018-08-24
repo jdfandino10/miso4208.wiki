@@ -14,7 +14,7 @@ La instalación de esta aplicación es sencilla pues esta se encuentra disponibl
 
 *MyExpenses instalada en un teléfono Android.*
 
-<img src="/jdfandino10/miso4208/blob/master/images/wiki/myexpenses/firstopen.png?raw=true" alt="Primera vez abriendo la aplicación MyExpenses" width="550">
+<img src="/jdfandino10/miso4208/blob/master/images/wiki/myexpenses/firstopen.png?raw=true" alt="Primera vez abriendo la aplicación MyExpenses" width="250">
 
 *MyExpenses abierta por primera vez en un teléfono Android.*
 
