@@ -4,12 +4,14 @@ Nuestra aplicación bajo pruebas (AUT) es Kouchat, cuyo principal propósito es 
 # Estrategia de pruebas
 Como estrategia de pruebas durante este sprint, de acuerdo a lo fijado por el curso, se realizarán pruebas eploratorias de E2E Testing y Headless Testing, inicialmente en este primer microsprint, pruebas exploratorias. La ejecución de estas pruebas se hizo manual para ver las funcionalidades y estructura básica de nuestra app Kouchat.
 
+#Contexto de ejecución del proceso de pruebas
+
 Nuestro presupuesto para esta fase fue de:
 
 - 2 horas persona
 - 0 horas máquina
 
-Dado que todas las pruebas fueron manuales
+Dado que todas las pruebas fueron manuales. No se necesitarán recursos adicionales
 
 # Objetivos del proceso de pruebas
 
