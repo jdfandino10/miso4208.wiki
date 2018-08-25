@@ -38,20 +38,18 @@ Las máquinas que se utilizaron fueron las siguientes:
 El objetivo de esta etapa es probar algunas funcionalidades de la aplicación de manera similar a como lo haría un usuario mediante la UI.
 
 # Funcionalidades a probar
-* Login:
-  * Usuario inexistente
-  * Usuario existente
-* Tareas/habitos:
-  * Añadir tarea diaria
-  * Añadir tarea pendiente
-  * Añadir hábito
-  * Cumplir tarea diaria
-  * Cumplir tarea pendiente
-  * Cumplir habito
-  * Buscar tareas/habitos
-* Tienda:
-  * Comprar recompensa
+
+* Cuenta:
+  * Crear una cuenta
+  * Modificar una cuenta
+  * Ordenar cuenta por último uso
+  * Agrupar cuenta por divisa
+* Transacciones:
+  * Crea una transacción
+  * Ver en detalle una transacción
+  * Editar una transacción
+  * Crear dos transacciones al mismo tiempo
 
 # Tipos y niveles de pruebas a realizar
 
-Las pruebas se harán a nivel de integración y serán de tipo bottom up, iniciando con las pruebas de login para luego hacer flujo de login + añadir tarea y finalmente login + añadir tarea + cumplir tarea + comprar recompensa.
+Las pruebas se harán a nivel de integración y serán de tipo bottom up, iniciando con las pruebas de cuenta para luego agregar transacciones a esta.
