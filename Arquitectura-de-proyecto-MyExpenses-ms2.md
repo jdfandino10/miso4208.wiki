@@ -1,0 +1,1 @@
+Para realizar las pruebas E2E (end-to-end) se utilizará la librería *Android Espresso*. *Espresso* ofrece una interfaz de código en *Java* para escribir la interacción a realizar con la aplicación. Las pruebas se correrán sobre un dispositivo Android conectado a la máquina de desarrollo.
