@@ -1,0 +1,1 @@
+Para hacer las pruebas de Habitica utilizamos el framework Cypress. Las pruebas que desarrollamos se pueden ver en [habitica_test.js](https://github.com/jdfandino10/miso4208/blob/master/MS2/habitica/cypress/integration/habitica_test.js).
