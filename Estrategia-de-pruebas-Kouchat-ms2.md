@@ -8,23 +8,23 @@ Para esta fase, se ejecutarán pruebas de integración E2E sobre nuestra aplicac
 
 Para llevar a cabo la ejecución de pruebas, se tomaron los recursos:
 
-6 horas-persona
-2 horas-máquina
+* 6 horas-persona
+* 2 horas-máquina
 
 En este proceso toca tener en cuenta que parte de las horas persona se dedicaron a la instalación de las herramientas E2E para móviles Android, y la curva de aprendizaje de estas herramientas. Las horas máquina fueron usadas para la validación de las pruebas automáticas.
 
 El ambiente de desarrollo consistió en un computador personal
--ASUS X555L
--Intel Core i7 5500U
--8GB RAM
--1TB HDD
+* ASUS X555L
+* Intel Core i7 5500U
+* 8GB RAM
+* 1TB HDD
  
 conectado a un dispositivo móvil
 
--Android  7.0
--MOTO G4
--2GB RAM
--16GB ROM
+* Android  7.0
+* MOTO G4
+* 2GB RAM
+* 16GB ROM
 
 #Objetivos del proceso de pruebas
 
@@ -32,11 +32,11 @@ El objetivo principal de desarrollar este proceso de pruebas consiste en probar 
 
 #Funcionalidades a probar
 
-*Chat principal
-**Envío de mensaje general
-**Ingreso a menú
-**Navegación a configuración
-**Navegación a información de la app
+* Chat principal
+* * Envío de mensaje general
+* * Ingreso a menú
+* * Navegación a configuración
+* * Navegación a información de la app
 
-*Configuración
-**Cambio de nombre (nickname)
+* Configuración
+* * Cambio de nombre (nickname)
