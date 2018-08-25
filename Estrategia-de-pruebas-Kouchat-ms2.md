@@ -4,7 +4,7 @@ Nuestra aplicación bajo pruebas (AUT) es Kouchat, cuyo principal propósito es 
 # Estrategia de pruebas
 Para esta fase, se ejecutarán pruebas de integración E2E sobre nuestra aplicación Android, para probar partes funcionales de la aplicación bajo prueba. Esto de acuerdo a lo establecido para este microsprint y sprint.
 
-#Contexto de ejecución del proceso de pruebas
+# Contexto de ejecución del proceso de pruebas
 
 Para llevar a cabo la ejecución de pruebas, se tomaron los recursos:
 
@@ -26,17 +26,17 @@ conectado a un dispositivo móvil
 * 2GB RAM
 * 16GB ROM
 
-#Objetivos del proceso de pruebas
+# Objetivos del proceso de pruebas
 
 El objetivo principal de desarrollar este proceso de pruebas consiste en probar funcionalidades de la interfaz gráfica con la que interactúa el usuario. Las pruebas a desarrollar son tipo E2E, es decir que se prueban funcionalidades que ofrece la aplicación.
 
-#Funcionalidades a probar
+# Funcionalidades a probar
 
 * Chat principal
-* * Envío de mensaje general
-* * Ingreso a menú
-* * Navegación a configuración
-* * Navegación a información de la app
+  * Envío de mensaje general
+  * Ingreso a menú
+  * Navegación a configuración
+  * Navegación a información de la app
 
 * Configuración
-* * Cambio de nombre (nickname)
+  * Cambio de nombre (nickname)
