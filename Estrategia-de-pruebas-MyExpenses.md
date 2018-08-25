@@ -17,7 +17,15 @@ StickyListHeaders
 Las pruebas en esta primera etapa son exploratorias con el fin de conocer lo que ofrece la aplicación. Es por esto que no se hace uso de herramientas automatizadas sino que se realiza un proceso manual de instalación y exploración. A continuación se listan los recursos destinadas para esto:
 
  - 2 horas persona (instalación y exploración)
- - 0 horas máquina (fase 100% manual)
+ - 1 horas máquina (instalación y exploración)
+
+La máquina que se utilizó para instalar la aplicación fue la siguiente:
+
+### Xiaomi Mi A1 con las siguientes especificaciones técnicas:
+ - Android Oreo
+ - Procesador: Qualcomm Snapdragon 625 2.0GHz octa-core Cortex A53 14nm FinFET
+ - RAM: 4 GB
+ - SSD: 64 GB
 
 # Objetivos del proceso de pruebas
 
