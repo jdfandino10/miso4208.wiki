@@ -6,6 +6,8 @@
 * **[Habitica, 18/08/18]** Descripción de app y su arquitectura. Se explicó de qué trata la app y qué tecnologías utiliza.
 * **[Habitica, 18/08/18]** Agregar objetivos de pruebas. Se describió que lo que buscamos es: 1. conocer mejor la app, 2. mejorar la experiencia de usuario, 3. agregar nuevas funcionalidades sin romper lo anterior.
 ## Micro Sprint 2
+* **[Kouchat, 24/08/18]** Se implementan las pruebas E2E bajo el framework Espresso para algunas de las funcionalidades dadas por Kouchat.
+* **[Kouchat, 23/08/18]** Se define la estrategia de pruebas y con ella el framework sobre el cuál se realizara la automatización: Espresso.
 * **[Habitica, 23/08/18]** Decidimos que contamos con 10 horas persona y máquina para la implementación de las pruebas e2e.
 * **[Habitica, 23/08/18]** Definimos las funcionalidades que vamos a probar. Al rededor de 10.
 * **[Habitica, 23/08/18]** Concluimos que las pruebas iban a ser a nivel de integración y de tipo bottom up.
