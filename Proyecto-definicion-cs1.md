@@ -1,0 +1,10 @@
+# Problema
+Toda aplicación debe pasar por un proceso de pruebas, que normalmente suele tomar muchos recursos de las empresas que se dedican a desarrollo de aplicaciones. La automatización de pruebas es un concepto que hoy día cualquier desarrollador al menos debe conocer, sin embargo la implementación, ejecución y mantenimiento de estas suele ser un trabajo costoso, tanto en recursos como en costos monetarios. De aquí nace la iniciativa para desarrollar <Nombre proyecto>, proyecto creado para reducir estos costos, ya que facilita la ejecución y el mantenimiento de las pruebas automáticas que estén definidas. Adicionalmente, facilita la creación de las pruebas automáticas que posteriormente podrán ejecutarse en <Nombre proyecto>.
+
+# Sistema bajo pruebas
+La herramienta <Nombre proyecto> nace para poder ejecutar pruebas sobre aplicaciones web y móviles. Para una primera fase, las aplicaciones sobre las cuales se ejecutarán las pruebas son [Habitica](https://github.com/jdfandino10/miso4208/wiki/Exploraci%C3%B3n-Habitica) para web, [Kouchat](https://github.com/jdfandino10/miso4208/wiki/Exploraci%C3%B3n-Kouchat) y [My Expenses](https://github.com/jdfandino10/miso4208/wiki/Exploraci%C3%B3n-MyExpenses) para probar las aplicaciones móviles. Para navegar sobre las características que se encontraron en la fase de exploración sobre cada una de ellas, hacer click sobre ellas.
+
+# Arquitectura de solución
+
+La arquitectura general de solución para desarrollar <Nombre proyecto> consiste en brindar la posibilidad de ejecución de pruebas automáticas sobre distintos ambientes que no necesariamente deban tener las empresas de desarrollo replicados, con el fin de reducir los costos que esto implica. El llamado a la aplicación estaría diseñado para que se pueda hacer manual o conectado a otras tareas como Integración Continua (CI) por ejemplo. Finalmente la herramienta debe ser capaz de generar  reportes sobre los resultados de las pruebas ejecutadas para su posterior análisis.
+La arquitectura más detallada se puede encontrar [aquí](https://github.com/jdfandino10/miso4208/wiki/Proyecto-arquitectura-cs1)
