@@ -27,9 +27,9 @@
 ## Cierre de Sprint 1
 
 ### Arquitectura de la solución
-* [Definición de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Proyecto-definicion-cs1)
-* [Arquitectura de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Proyecto-arquitectura-cs1)
-* [Avance de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Proyecto-avance-cs1)
+* [Definición de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Definición-de-proyecto)
+* [Arquitectura de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-proyecto)
+* [Avance de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Avance-de-proyecto)
 # Sprint 2
 # Sprint 3
 # Sprint 4
