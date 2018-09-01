@@ -1,11 +1,11 @@
 # Arquitectura de Proyecto
-La herramienta <Nombre proyecto> permite a los usuarios o agentes externos correr pruebas sobre sus aplicaciones web y móviles de una manera clara y simple, solamente deben enviar los parámetros de las plataformas sobre las cuales quieren correr pruebas de la aplicación que se esté desarrollando, el sitio sobre el cual se realizarán las pruebas y especificar las pruebas que se desean correr. <Nombre proyecto> permite además integrar las pruebas con un sistema de control de versiones de pruebas externo para tener mayor mantenibilidad y control sobre las pruebas que se ejecutan en la herramienta, como también la generación de las mismas.
+La herramienta Top Testing Tool permite a los usuarios o agentes externos correr pruebas sobre sus aplicaciones web y móviles de una manera clara y simple, solamente deben enviar los parámetros de las plataformas sobre las cuales quieren correr pruebas de la aplicación que se esté desarrollando, el sitio sobre el cual se realizarán las pruebas y especificar las pruebas que se desean correr. Top Testing Tool permite además integrar las pruebas con un sistema de control de versiones de pruebas externo para tener mayor mantenibilidad y control sobre las pruebas que se ejecutan en la herramienta, como también la generación de las mismas.
 
-La arquitectura detallada definida para <Nombre proyecto> se muestra a continuación
+La arquitectura detallada definida para Top Testing Tool se muestra a continuación
 
 ![Arquitectura de solución](https://github.com/jdfandino10/miso4208/blob/master/images/wiki/proyecto/arquitecturapruebas.svg)
 
-De esta manera, el usuario tiene la capacidad de iniciar la ejecución de pruebas desde una aplicación web, así como también lo pueden hacer aplicaciones externas al comunicarse con <Nombre proyecto> desde una API REST.
+De esta manera, el usuario tiene la capacidad de iniciar la ejecución de pruebas desde una aplicación web, así como también lo pueden hacer aplicaciones externas al comunicarse con Top Testing Tool desde una API REST.
 
 La aplicación web también permite al usuario interactuar con la creación de pruebas que se ejecutarán de manera automáticamente con una interfaz y lenguaje amigable para una persona.
 
@@ -15,5 +15,5 @@ El motor de pruebas es el encargado finalmente de realizar el proceso de pruebas
 
 El repositorio local de pruebas se encarga de almacenar las pruebas que serán ejecutadas por el motor. Este repositorio es posible modificarlo a través del generador de pruebas o con un sistema de control de versiones externo, como por ejemplo Git. Esto, para permitir mayor flexibilidad y mantenibilidad sobre las pruebas que la herramienta debe ejecutar.
 
-Así queda concluida la arquitectura de <Nombre proyecto>, que permitirá a las empresas de desarrollo de software automatizar su proceso de pruebas de aplicaciones web y móviles de una manera clara y simple!
+Así queda concluida la arquitectura de Top Testing Tool, que permitirá a las empresas de desarrollo de software automatizar su proceso de pruebas de aplicaciones web y móviles de una manera clara y simple!
 
