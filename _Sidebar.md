@@ -24,6 +24,12 @@
 * [End-2-end Habitica](https://github.com/jdfandino10/miso4208/wiki/End-2-end-Habitica-ms2)
 * [End-2-end Kouchat](https://github.com/jdfandino10/miso4208/wiki/End-2-end-Kouchat-ms2)
 * [End-2-end MyExpenses](https://github.com/jdfandino10/miso4208/wiki/End-2-end-MyExpenses-ms2)
+## Cierre de Sprint 1
+
+### Arquitectura de la solución
+* [Definición de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Proyecto-definicion-cs1)
+* [Arquitectura de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Proyecto-arquitectura-cs1)
+* [Avance de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Proyecto-avance-cs1)
 # Sprint 2
 # Sprint 3
 # Sprint 4
