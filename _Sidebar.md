@@ -31,6 +31,15 @@
 * [Arquitectura de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-proyecto)
 * [Avance de proyecto Automatización de pruebas](https://github.com/jdfandino10/miso4208/wiki/Avance-de-proyecto)
 # Sprint 2
+## Micro Sprint 1
+### Estrategia de pruebas
+* [Estrategia de pruebas Habitica](https://github.com/jdfandino10/miso4208/wiki/Estrategia-de-pruebas-Habitica-s2-ms1)
+* [Estrategia de pruebas Kouchat](https://github.com/jdfandino10/miso4208/wiki/Estrategia-de-pruebas-Kouchat-s2-ms1)
+* [Estrategia de pruebas MyExpenses](https://github.com/jdfandino10/miso4208/wiki/Estrategia-de-pruebas-MyExpenses-s2-ms1)
+### Arquitectura de la solución
+* [Arquitectura de proyecto Habitica](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-proyecto-Habitica-s2-ms1)
+* [Arquitectura de proyecto Kouchat](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-proyecto-Kouchat-s2-ms1)
+* [Arquitectura de proyecto MyExpenses](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-proyecto-MyExpenses-s2-ms1)
 # Sprint 3
 # Sprint 4
 # Sprint 5
