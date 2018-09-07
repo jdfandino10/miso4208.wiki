@@ -20,6 +20,6 @@ Queremos probar el sistema como tal, pero ninguna funcionalidad en específico. 
 Para esta prueba realizaremos monkey testing sobre la aplicación. La taxonomía de este tipo de prueba se ve a continuación:
 ![Taxonomía monkey test](https://raw.githubusercontent.com/jdfandino10/miso4208/master/images/wiki/monkey.jpg)
 
-* Imagen tomada de la presentacion [A Taxonomy of Testing Types](https://resources.sei.cmu.edu/asset_files/Webinar/2016_018_101_450425.pdf) *
+*Imagen tomada de la presentacion [A Taxonomy of Testing Types](https://resources.sei.cmu.edu/asset_files/Webinar/2016_018_101_450425.pdf)*
 
 El nivel de estas pruebas es de sistema, puesto que se probaran distintos flujos aleatorios para validar el comportamiento de la aplicación como un todo.
