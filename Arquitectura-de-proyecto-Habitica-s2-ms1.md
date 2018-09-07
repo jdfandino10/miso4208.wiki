@@ -1,0 +1,1 @@
+Para realizar las pruebas se utilizará el software Cypress. Cypress se correrá en local en una máquina Windows 10 con 4 gigas de RAM y un procesador intel core i5 @ 2,30GHz. Las pruebas se harán sobre la aplicación en producción, utilizando un usuario nuevo creado para este fin.
