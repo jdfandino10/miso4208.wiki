@@ -1,0 +1,1 @@
+Para realizar las pruebas se utilizará el comando `adb shell monkey`. Este se correrá en un dispositivo Xiaomi Mi A1 con Android Oreo. Las pruebas se harán sobre la versión en producción de la aplicación, es decir, la versión que se descargó de la tienda Google Play Store.
