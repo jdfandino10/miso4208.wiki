@@ -5,15 +5,15 @@ Esta aplicación sigue la arquitectura de cliente-servidor, donde el servidor ut
 
 # Contexto de ejecución del proceso de pruebas
 
-Contamos con 1,5 horas máquina y persona para ejecutar las pruebas, lo cual creemos es más que suficiente. Para esta aplicación, no contaremos con presupuesto monetario. Las pruebas se correrán en un dispositivo Android Mi A1 con Android Orero. Utilizaremos el comando `adb shell monkey` para correr las pruebas sobre el dispositivo.
+Contamos con 1,5 horas máquina y persona para ejecutar las pruebas, lo cual creemos es más que suficiente. Para esta aplicación, no contaremos con presupuesto monetario. Las pruebas se correrán en un Windows 10 con 4gb de RAM y un procesador intel core i5 @ 2.30GHz, y se harán sobre la aplicación que está en producción. Utilizaremos el framework de Cypress para escribir las pruebas.
 
 # Objetivos del proceso de pruebas
 
-Nuestro principal objetivo en esta prueba es encontrar defectos funcionales que puedan ocurrir al seguir flujos poco comunes. Es decir, la forma en la que pueda responder la aplicación al tener comportamiento aleatorio y de cierta forma "sin sentido" sobre la misma. Para esta etapa no nos interesa la cobertura ni que sea rápido.
+Nuestro principal objetivo en esta prueba es encontrar defectos funcionales que puedan ocurrir al seguir flujos poco comunes. No nos interesa la cobertura ni que sea rápido.
 
 # Funcionalidades a probar
 
-Queremos probar el sistema como tal, pero ninguna funcionalidad en específico. Queremos ver si al realizar algún flujo de eventos que sea poco común (pero que de todas maneras sea posible para el usuario) el sistema se llega a romper. Para esto las pruebas consistirán en interacciones pseudo-aleatorias con la interfaz simulando un usuario realizando cosas "sin sentido" en la aplicación. 
+Queremos probar el sistema como tal, pero ninguna funcionalidad en específico. Queremos ver si al realizar algún flujo de eventos que sea poco común (pero que de todas maneras sea posible para el usuario) el sistema se llega a romper.
 
 # Tipos y niveles de pruebas a realizar
 
