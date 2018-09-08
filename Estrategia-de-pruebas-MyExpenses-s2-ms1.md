@@ -1,7 +1,6 @@
 # Descripción app y arquitectura
 
-Habitica es un juego cuyo principal propósito es gamificar la vida real de sus usuarios para que así puedan cumplir sus objetivos.
-Esta aplicación sigue la arquitectura de cliente-servidor, donde el servidor utiliza el framework Express.js corriendo en Node.js y el cliente está hecho con el framework Vue.js. El proyecto es Open Source, y cuenta con una guía muy detallada en donde se explica cómo se puede contribuir a su desarrollo.
+MyExpenses es una aplicación móvil cuyo principal propósito ayudar a sus usuarios a manejar sus finanzas personales. Se trata de una aplicación Android nativa escrita en Java usando el Android SDK Version 27. El proyecto es Open Source y se ofrece bajo la licencia GPL v2.0
 
 # Contexto de ejecución del proceso de pruebas
 
