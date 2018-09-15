@@ -20,4 +20,5 @@
 ## Micro Sprint 4
 * **[Proyecto, 07/09/18]** Decidimos que vamos a integrar nuestra aplicación con gremlin JS para web.
 ## Micro Sprint 5
-* **[Proyecto, 07/09/18]** Decidimos que vamos a integrar nuestra aplicación con Cucumber.
+* **[Proyecto, 14/09/18]** Decidimos que vamos a integrar nuestra aplicación con Cucumber.
+* **[Proyecto, 14/09/18]** Decidimos no usar front para concentrar nuestros esfuerzos en la plataforma que expondremos mediante APIs.
