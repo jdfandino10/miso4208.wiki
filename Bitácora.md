@@ -16,3 +16,8 @@
 * **[Proyecto, 30/08/18]** Tenemos dos ideas: una es tener una plataforma que sea un cronjob configurable para correr pruebas y que tenga un api que permita correrlas cuando se pida, y la otra es ofrecer cypress-as-a-service para que los usuarios puedan especificar una configuración de user-agents y resoluciones para correr sus tests en la nube y así no tener que instalar los distintos user-agents.
 * **[Proyecto, 30/08/18]** Escogimos la idea de cypress-as-a-service
 * **[Proyecto, 30/08/18]** Nos dimos cuenta que cypress no soporta firefox
+# Sprint 2
+## Micro Sprint 4
+* **[Proyecto, 07/09/18]** Decidimos que vamos a integrar nuestra aplicación con gremlin JS para web.
+## Micro Sprint 5
+* **[Proyecto, 07/09/18]** Decidimos que vamos a integrar nuestra aplicación con Cucumber.
