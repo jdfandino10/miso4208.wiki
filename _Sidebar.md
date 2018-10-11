@@ -52,5 +52,6 @@
 ### Arquitectura de la solución
 * [Arquitectura de proyecto](https://github.com/jdfandino10/miso4208/wiki/Arquitectura-de-proyecto-ms5)
 # Sprint 3
+## [Reporte Sprint 3](https://github.com/jdfandino10/miso4208/wiki/Reporte-Sprint-3)
 # Sprint 4
 # Sprint 5
