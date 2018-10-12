@@ -27,28 +27,22 @@ Queremos probar el sistema como tal, pero ninguna funcionalidad en específico.
 
 ## Tipos y niveles de pruebas a realizar
 
-TODO
+Por todo lo anterior, vamos a realizar pruebas tipo monkey test, visual regresion tests y mutation tests.
 
 # Diseño herramienta
 La herramienta Top Testing Tool permite a los usuarios o agentes externos correr pruebas sobre sus aplicaciones web y móviles de una manera clara y simple, solamente deben enviar los parámetros de las plataformas sobre las cuales quieren correr pruebas de la aplicación que se esté desarrollando, el sitio sobre el cual se realizarán las pruebas y especificar las pruebas que se desean correr. Top Testing Tool permite además integrar las pruebas con un sistema de control de versiones de pruebas externo para tener mayor mantenibilidad y control sobre las pruebas que se ejecutan en la herramienta, como también la generación de las mismas.
 
 La arquitectura detallada definida para Top Testing Tool se muestra a continuación
 
-![Arquitectura de solución](https://github.com/jdfandino10/miso4208/blob/master/images/wiki/proyecto/arquitecturapruebas.svg)
+![Arquitectura de solución](https://lh5.googleusercontent.com/D9D7SsMMvMQhJ2nF7xD4NeV6cVf1DyW1ZU4kNNmoDt5VKUMKDBYYLVrwopufp8MBvtgKs2Em34HWOzBOBoF0=w1920-h868)
 
 De esta manera, el usuario tiene la capacidad de iniciar la ejecución de pruebas desde una aplicación web, así como también lo pueden hacer aplicaciones externas al comunicarse con Top Testing Tool desde una API REST.
 
-La aplicación web también permite al usuario interactuar con la creación de pruebas que se ejecutarán de manera automáticamente con una interfaz y lenguaje amigable para una persona.
+El server se encarga de coordinar las solicitudes y encolar las pruebas a correr para que los workers se encarguen de la ejecución en paralelo. Cada uno de los workers tiene la capacidad de correr todos los tipos de pruebas, y dichos workers pueden estar corriendo en distintas máquinas para mayor eficiencia. Al finalizar la ejecución de cada worker, se envía un mensaje por correo electrónico al usuario para informarle los resultados del proceso de pruebas. // TODO: Será que hacemos workers para solo Android/iOS?
 
-El núcleo se encarga de coordinar todo: al llegar solicitudes de la aplicación web o de la API REST para ejecutar pruebas, carga las pruebas que están almacenadas en un repositorio local de la herramienta para ejecutarlas de modo automático usando el motor de pruebas designado para la aplicación bajo prueba. Al finalizar la ejecución, envía un mensaje por correo electrónico al usuario para que este esté informado de que su proceso de pruebas ha finalizado.
-
-El motor de pruebas es el encargado finalmente de realizar el proceso de pruebas que el usuario demanda a partir de la aplicación web o la API REST.
-
-El repositorio local de pruebas se encarga de almacenar las pruebas que serán ejecutadas por el motor. Este repositorio es posible modificarlo a través del generador de pruebas o con un sistema de control de versiones externo, como por ejemplo Git. Esto, para permitir mayor flexibilidad y mantenibilidad sobre las pruebas que la herramienta debe ejecutar.
+Cada worker también maneja un repositorio local de pruebas. Este se encarga de almacenar las pruebas que serán ejecutadas. Este repositorio es posible modificarlo a través del generador de pruebas o con un sistema de control de versiones externo, como por ejemplo Git. Esto, para permitir mayor flexibilidad y mantenibilidad sobre las pruebas que la herramienta debe ejecutar.
 
 Así queda concluida la arquitectura de Top Testing Tool, que permitirá a las empresas de desarrollo de software automatizar su proceso de pruebas de aplicaciones web y móviles de una manera clara y simple!
-
-TODO CORREGIR CON LO NUEVO
 
 # Funcionalidades herramienta
 
@@ -68,4 +62,4 @@ TODO
 
 # Defectos encontrados
 
-TODO
+Después de realizar los tests en las aplicaciones, no encontramos ningún defecto nuevo en ellas.
