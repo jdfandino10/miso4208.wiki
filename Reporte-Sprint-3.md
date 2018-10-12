@@ -54,7 +54,7 @@ Así queda concluida la arquitectura de Top Testing Tool, que permitirá a las e
 
 * **Visual Regresion Testing**: El usuario puede especificar dos links (ej. link del proyecto en producción y link del proyecto en el servidor de pruebas) a partir de los cuales se le enviará un correo con una imagen donde se evidencie las diferencias que hay entre las dos.
 
-* **Mutation testing**: El usuario puede especificar un repositorio de github al cual le quiere hacer mutation testing.
+* **Mutation testing**: El usuario puede especificar un repositorio de github al cual le quiere hacer mutation testing. Para projectos java se hace con Pitest, para android con MutAPK.
 
 # Demos
 
