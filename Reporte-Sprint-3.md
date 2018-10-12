@@ -15,7 +15,7 @@ MyExpenses es una aplicación móvil cuyo principal propósito ayudar a sus usua
 
 ## Contexto de ejecución del proceso de pruebas
 
-Contamos con 1,5 horas máquina y persona para ejecutar las pruebas, lo cual creemos es más que suficiente. Para esta aplicación, no contaremos con presupuesto monetario. Las pruebas se correrán en un Windows 10 con 4gb de RAM y un procesador intel core i5 @ 2.30GHz, y se harán sobre la aplicación que está en producción. Utilizaremos el framework de Cypress para escribir las pruebas.
+Contamos con 4,5 horas máquina y persona para ejecutar las pruebas, lo cual creemos es más que suficiente. Para esta aplicación, no contaremos con presupuesto monetario. Las pruebas se correrán en un Windows 10 con 4gb de RAM y un procesador intel core i5 @ 2.30GHz, y se harán sobre las apps que está en producción.
 
 ## Objetivos del proceso de pruebas
 
