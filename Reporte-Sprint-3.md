@@ -54,8 +54,8 @@ Así queda concluida la arquitectura de Top Testing Tool, que permitirá a las e
 
 * **Visual Regresion Testing**: El usuario puede especificar dos links (ej. link del proyecto en producción y link del proyecto en el servidor de pruebas) a partir de los cuales se le enviará un correo con una imagen donde se evidencie las diferencias que hay entre las dos.
 
-* **Mutation testing**: El usuario puede especificar un repositorio de github al cual le quiere hacer mutation testing. Para proyectos java se hace con Pitest, para android con MutAPK.
-Para proyectos o archivos en JavaScript, se utiliza Stryker, este último recibe el link del repositorio donde yace el código fuente a mutar y el suite de pruebas de unidad que se desea evaluar a través de mutation testing. Además se especifica la ruta donde se encuentra cada uno de ellos
+* **Mutation testing**: El usuario puede especificar un repositorio de Github al cual le quiere hacer mutation testing. Para proyectos java se hace con Pitest, para android con MutAPK.
+Para proyectos o archivos en JavaScript, se utiliza Stryker, este último recibe el link del repositorio donde yace el código fuente a mutar y el suite de pruebas de unidad que se desea evaluar a través de mutation testing. Además se especifica la ruta donde se encuentra cada uno de ellos. El repositorio debe tener en su raíz el archivo package.json actualizado con las dependencias de npm necesarias para ejecutar el código y sus respectivas pruebas.
 
 # Demos
 
