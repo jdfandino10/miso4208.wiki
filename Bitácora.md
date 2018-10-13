@@ -22,3 +22,19 @@
 ## Micro Sprint 5
 * **[Proyecto, 14/09/18]** Decidimos que vamos a integrar nuestra aplicación con Cucumber.
 * **[Proyecto, 14/09/18]** Decidimos no usar front para concentrar nuestros esfuerzos en la plataforma que expondremos mediante APIs.
+## Cierre Sprint 2
+* **[Proyecto, 21/09/18]** Se actualizó la herramienta para soportar BDT y random testing en aplicaciones web. Se modificó la configuración del servidor para ajustarse más al esquema de RabbitMQ.
+
+# Sprint 3
+## Micro Sprint 7
+* **[Proyecto, 22/09/18]** Debemos probar el esquema de RabbitMQ utilizado en paralelo en varios servidores.
+* **[Proyecto, 22/09/18]** Debemos validar los demos antes de mostrarlos.
+* **[Proyecto, 25/09/18]** Se empezó la idea de cómo implementar VRT en nuestra herramienta.
+
+## Micro Sprint 8
+* **[Proyecto, 4/10/18]** Se ideó la manera de cómo ingresar generación automática de datos a nuestras funcionalidades existentes.
+* **[Proyecto, 5/08/18]** Decidimos utilizar Stryker como framework para ejecutar mutation testing.
+
+## Cierre Sprint 3
+* **[Proyecto, 11/10/18]** Se implementó VRT en nuestra herramienta de pruebas automáticas.
+* **[Proyecto, 12/10/18]** Se implementó Mutation testing a través de stryker en nuestra herramienta.
