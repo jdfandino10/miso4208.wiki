@@ -38,7 +38,7 @@ La arquitectura detallada definida para Top Testing Tool se muestra a continuaci
 
 De esta manera, el usuario tiene la capacidad de iniciar la ejecución de pruebas desde una aplicación web, así como también lo pueden hacer aplicaciones externas al comunicarse con Top Testing Tool desde una API REST.
 
-El server se encarga de coordinar las solicitudes y encolar las pruebas a correr para que los workers se encarguen de la ejecución en paralelo. Cada uno de los workers tiene la capacidad de correr todos los tipos de pruebas, y dichos workers pueden estar corriendo en distintas máquinas para mayor eficiencia. Al finalizar la ejecución de cada worker, se envía un mensaje por correo electrónico al usuario para informarle los resultados del proceso de pruebas. // TODO: Será que hacemos workers para solo Android/iOS? Osea tener otra cola que reciba tareas de moviles
+El server se encarga de coordinar las solicitudes y encolar las pruebas a correr para que los workers se encarguen de la ejecución en paralelo. Cada uno de los workers tiene la capacidad de correr todos los tipos de pruebas, y dichos workers pueden estar corriendo en distintas máquinas para mayor eficiencia. Al finalizar la ejecución de cada worker, se envía un mensaje por correo electrónico al usuario para informarle los resultados del proceso de pruebas.
 
 Cada worker también maneja un repositorio local de pruebas. Este se encarga de almacenar las pruebas que serán ejecutadas. Este repositorio es posible modificarlo a través del generador de pruebas o con un sistema de control de versiones externo, como por ejemplo Git. Esto, para permitir mayor flexibilidad y mantenibilidad sobre las pruebas que la herramienta debe ejecutar.
 
