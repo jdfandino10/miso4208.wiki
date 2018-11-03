@@ -38,3 +38,18 @@
 ## Cierre Sprint 3
 * **[Proyecto, 11/10/18]** Se implementó VRT en nuestra herramienta de pruebas automáticas.
 * **[Proyecto, 12/10/18]** Se implementó Mutation testing a través de stryker en nuestra herramienta.
+
+# Sprint 4
+## Micro Sprint 10
+* **[Proyecto, 18/10/18]** Debemos mezclar BDT con generación de datos.
+* **[Proyecto, 18/10/18]** Debemos mezclar VRT con E2E testing.
+* **[Proyecto, 19/10/18]** Nos dimos cuenta que es necesario para poder grabar videos claros para los reportes la utilización de Cypress nuevamente en nuestra herramienta.
+
+## Micro Sprint 8
+* **[Proyecto, 25/10/18]** Se realizó el merge de los branches refactor y master que estaban separados desde el Sprint 3.
+* **[Proyecto, 26/08/18]** Se empezó a buscar posibles soluciones sobre la implementación de usability testing.
+
+## Cierre Sprint 3
+* **[Proyecto, 31/10/18]** Se implementó mezcla BDT con generación de datos.
+* **[Proyecto, 1/11/18]** Se implementó mezcla VRT con E2E testing.
+* **[Proyecto, 2/11/18]** Se implementó usability testing.
