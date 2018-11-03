@@ -45,11 +45,11 @@
 * **[Proyecto, 18/10/18]** Debemos mezclar VRT con E2E testing.
 * **[Proyecto, 19/10/18]** Nos dimos cuenta que es necesario para poder grabar videos claros para los reportes la utilización de Cypress nuevamente en nuestra herramienta.
 
-## Micro Sprint 8
+## Micro Sprint 11
 * **[Proyecto, 25/10/18]** Se realizó el merge de los branches refactor y master que estaban separados desde el Sprint 3.
 * **[Proyecto, 26/08/18]** Se empezó a buscar posibles soluciones sobre la implementación de usability testing.
 
-## Cierre Sprint 3
+## Cierre Sprint 4
 * **[Proyecto, 31/10/18]** Se implementó mezcla BDT con generación de datos.
 * **[Proyecto, 1/11/18]** Se implementó mezcla VRT con E2E testing.
 * **[Proyecto, 2/11/18]** Se implementó usability testing.
