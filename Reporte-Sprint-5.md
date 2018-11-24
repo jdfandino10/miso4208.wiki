@@ -58,14 +58,13 @@ En este sprint de consolidación de la herramienta, se enfocó en realizar ajust
 ## Web Behaviour Driven Testing
 A continuación se muestra la mejora realizada para la combinación de BDT con generación de datos y envío de datos al correo:
 
-[Mejora BDT Generación de datos](https://uniandes-my.sharepoint.com/:v:/g/personal/jg_angel10_uniandes_edu_co/EZ_BeMGcoyBOkpzLCtEQ2-YB1FuG7zax8TToEXvIbJFUPg?e=jycsCi)
+(Requiere login uniandes) [Mejora BDT Generación de datos](https://uniandes-my.sharepoint.com/:v:/g/personal/jg_angel10_uniandes_edu_co/EZ_BeMGcoyBOkpzLCtEQ2-YB1FuG7zax8TToEXvIbJFUPg?e=jycsCi)
 
 
 ## Android Random Testing
 Entre las pruebas sobre nuestras aplicaciones seleccionadas, tenemos random testing sobre Android:
 
-(Requiere login uniandes)
-[Random android aplicado a My Expenses y Kouchat](https://uniandes-my.sharepoint.com/:v:/g/personal/jg_angel10_uniandes_edu_co/EY7z_42gTkpOnQ7EJfClfzQBI1WZrBZLQbizZ733W2M74Q?e=rgeY3h)
+(Requiere login uniandes) [Random android aplicado a My Expenses y Kouchat](https://uniandes-my.sharepoint.com/:v:/g/personal/jg_angel10_uniandes_edu_co/EY7z_42gTkpOnQ7EJfClfzQBI1WZrBZLQbizZ733W2M74Q?e=rgeY3h)
 
 
 
