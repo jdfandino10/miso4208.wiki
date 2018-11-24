@@ -1,0 +1,1 @@
+[Random android aplicado a My Expenses y Kouchat](https://uniandes-my.sharepoint.com/:v:/g/personal/jg_angel10_uniandes_edu_co/EY7z_42gTkpOnQ7EJfClfzQBI1WZrBZLQbizZ733W2M74Q?e=rgeY3h)
