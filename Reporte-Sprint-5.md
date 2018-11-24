@@ -55,7 +55,9 @@ En este sprint de consolidación de la herramienta, se enfocó en realizar ajust
 
 # Demos
 
-## Entre las pruebas sobre nuestras aplicaciones seleccionadas, tenemos random testing sobre Android:
+## Android Random Testing
+Entre las pruebas sobre nuestras aplicaciones seleccionadas, tenemos random testing sobre Android:
+
 (Requiere login uniandes)
 [Random android aplicado a My Expenses y Kouchat](https://uniandes-my.sharepoint.com/:v:/g/personal/jg_angel10_uniandes_edu_co/EY7z_42gTkpOnQ7EJfClfzQBI1WZrBZLQbizZ733W2M74Q?e=rgeY3h)
 
