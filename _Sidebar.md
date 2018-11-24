@@ -56,4 +56,4 @@
 # Sprint 4
 * [Reporte Sprint 4](https://github.com/jdfandino10/miso4208/wiki/Reporte-Sprint-4)
 # Sprint 5
-* [Reporte Sprint 4](https://github.com/jdfandino10/miso4208/wiki/Reporte-Sprint-5)
+* [Reporte Sprint 5](https://github.com/jdfandino10/miso4208/wiki/Reporte-Sprint-5)
